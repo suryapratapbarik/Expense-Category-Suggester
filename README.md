@@ -1,4 +1,4 @@
-# Install all required libraries, including the new one
+# Install all required libraries
 pip install -r requirements.txt
 
 # Run the app
